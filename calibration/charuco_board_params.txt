@@ -1,0 +1,5 @@
+cols=7
+rows=5
+square_mm=30.0
+marker_mm=22.0
+dict=DICT_4X4_50

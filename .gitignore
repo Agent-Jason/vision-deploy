@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+configs/cameras.json
+calibration/*_stereo.npz
+calibration/*_calib_frames/
+screenshot_*.jpg
